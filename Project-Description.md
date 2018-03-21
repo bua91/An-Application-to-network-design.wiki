@@ -1,6 +1,6 @@
-# ## # Project Description:
+# Project Description:
 To design the basic network model presented in “An Application to Network Design” with the below mentioned inputs and outputs.
-## # INPUT: 
+## INPUT: 
 •	N: number of nodes = 20
 •	bij: the traffic demand values between pairs of nodes.
 •	aij:  the unit cost values for the potential links.
@@ -9,7 +9,7 @@ To design the basic network model presented in “An Application to Network Desi
 •	For generating the aij values, do the following. For any given i, pick k random indices j1, j2,....jk, all different from each other and from i. Then set aij1 = aij2 = .....= aijk = 1 and set aij = 100, whenever j != j1,... jk. Carry out this independently for every i.
 •	k = 3,4,…,14. For each run new random  aij  values are generated.
 
-## ## # OUTPUT:
+## OUTPUT:
 The program will generate a network topology with capacities assigned to the links, according to the shortest path based fast solution method. It generates total cost and density of the network for each k value. The following graphs will be shown after the program output:
 •	Graph of total cost vs k
 •	Graph of Density vs k
